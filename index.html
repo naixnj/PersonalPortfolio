@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Naix NJ D. Alegrado | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="navbar">
+      <a class="logo" href="#home">Naix NJ D. Alegrado</a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. HOME -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="greeting">Hello, I'm</p>
+        <h1>Naix NJ D. Alegrado</h1>
+        <p class="tagline">Welcome to my portfolio! I'm a student who enjoys building things for the web. Take a look around.</p>
+        <a class="btn" href="#projects">See my work</a>
+      </div>
+      <img class="profile-pic" src="images/naix.png" alt="Profile picture of Your Name">
+    </section>
+
+    <!-- 2. ABOUT -->
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <div class="about-grid">
+        <article>
+          <h3>Background</h3>
+          <p>Hello my name is Naix, I'm an IT Student for the School of UNM and I'm from Molave, Zamboanga Del Sur.</p>
+        </article>
+        <article>
+          <h3>Education</h3>
+          <p>University Of Northern Mindanao, BSIT, 1ˢᵗ Year.</p>
+        </article>
+        <article>
+          <h3>Interests</h3>
+          <p>My hobbies include running, playing pickleball, and gaming(mostly FPS games).When it comes to music, Joji is my favorite.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 3. SKILLS -->
+    <section id="skills" class="section alt">
+      <h2>Skills</h2>
+      <ul class="skills-list">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Flexbox</li>
+        <li>CSS Grid</li>
+        <li>Responsive Design</li>
+        <li>Problem Solving</li>
+        <li>Teamwork</li>
+      </ul>
+    </section>
+
+    <!-- 4. PROJECTS -->
+    <section id="projects" class="section">
+      <h2>My Projects</h2>
+      <p class="section-intro">Here are some of the projects I've created while learning programming and web development.</p>
+      <div class="project-grid">
+
+        <article class="card project-card">
+          <img class="project-img" src="images/PINSystem.jpg" alt="Screenshot of the PIN Verification System program">
+          <div class="project-body">
+            <h3>PIN Verification System</h3>
+            <p>A Python-based PIN verification program that allows users three attempts to enter the correct PIN before the account gets locked.</p>
+            <ul class="tech-tags">
+              <li>Python</li>
+              <li>while loops</li>
+              <li>conditional statements</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img class="project-img" src="images/Fizzbuzz.jpg" alt="Screenshot of the FizzBuzz program output">
+          <div class="project-body">
+            <h3>FizzBuzz Program</h3>
+            <p>A Python program that uses loops and conditional statements to display Fizz, Buzz, and FizzBuzz based on number divisibility.</p>
+            <ul class="tech-tags">
+              <li>Python</li>
+              <li>loops</li>
+              <li>conditional statements</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="card project-card">
+          <img class="project-img" src="images/Portfolio.jpg" alt="Screenshot of my personal portfolio website">
+          <div class="project-body">
+            <h3>Personal Portfolio Website</h3>
+            <p>A personal website created using HTML and CSS to showcase my background, skills, projects, and contact information.</p>
+            <ul class="tech-tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>Flexbox</li>
+              <li>CSS Grid</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- 5. CONTACT -->
+    <section id="contact" class="section alt">
+      <h2>Contact</h2>
+      <form class="contact-form" action="#" method="post">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="What is this about?" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+        <button type="submit" class="btn">Send message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Naix. Made with HTML and CSS.</p>
+  </footer>
+
+</body>
+</html>
